@@ -1,0 +1,11 @@
+{
+    "id": "snippet-downloader",
+    "name": "Snippet Downloader",
+    "version": "0.0.1",
+    "minAppVersion": "1.0.0",
+    "description": "Download CSS files from GitHub to the vault's snippets folder.",
+    "author": "ipshing",
+    "authorUrl": "https://github.com/ipshing",
+    "fundingUrl": "https://ko-fi.com/ipshing",
+    "isDesktopOnly": false
+}
